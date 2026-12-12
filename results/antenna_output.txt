@@ -1,0 +1,26 @@
+== Dipoles ==
+Hertzian dipole: D = 1.500 (theory 1.5 = 1.76 dBi), HPBW = 90.1 deg (theory 90)
+Half-wave dipole: D = 1.641 = 2.15 dBi (theory 1.64 = 2.15 dBi), HPBW = 78.1 deg (theory 78)
+Half-wave dipole radiation resistance about 73.1 ohm; at 100 MHz its length is 1.50 m
+
+== Small loop ==
+Small loop has the same pattern as a Hertzian dipole: D = 1.500
+
+== Uniform linear arrays (isotropic elements, spacing d, N elements) ==
+N = 2, d = 0.5 lambda broadside: D = 2.00 (about N = 2), HPBW = 60.0 deg (about 102/N = 51.0)
+N = 4, d = 0.5 lambda broadside: D = 4.00 (about N = 4), HPBW = 26.4 deg (about 102/N = 25.5)
+N = 8, d = 0.5 lambda broadside: D = 8.00 (about N = 8), HPBW = 12.9 deg (about 102/N = 12.8)
+N = 8 steered to 60 deg (progressive phase beta = -90.0 deg): main beam found at 60.0 deg
+N = 8, d = 1.0 lambda gives grating lobes: full-strength lobes at [0, 90, 180] deg (broadside plus endfire)
+N = 8 broadside: first side lobe level -12.8 dB (theory about -12.8 dB)
+Pattern multiplication: 8 half-wave dipoles at 0.5 lambda: D = 8.4 = 9.2 dBi
+
+== Friis transmission and link budget ==
+2.4 GHz, 1 km, Pt = 1 W, Gt = 12 dBi, Gr = 6 dBi: free-space loss 100.0 dB, received power 6.24e-09 W = -52.0 dBm
+Check: Pr(dBm) = Pt(dBm) + Gt + Gr - FSPL = -52.0 dBm
+Effective aperture of a 12 dBi antenna at 2.4 GHz: 0.0197 m^2
+
+== Rectangular microstrip patch design (transmission-line model) ==
+f = 2.4 GHz, FR-4 (er 4.4, h 1.6 mm): W = 38.04 mm, L = 29.44 mm, effective er = 4.086
+f = 5.8 GHz, FR-4 (er 4.4, h 1.6 mm): W = 15.74 mm, L = 11.75 mm, effective er = 3.841
+Consistency check (inverts the same design equations): resonant frequency from the designed length = 2.400 GHz
